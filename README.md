@@ -1,6 +1,6 @@
 # ISM2411 Capstone: Arena Ticket Sales Analysis
 
-# [Watch my 5-minute video walkthrough](PASTE-YOUR-YOUTUBE-LINK-HERE)
+# [Watch my 5-minute video walkthrough](https://youtu.be/Hhzey3DA8t8)
 
 **Name:** Dang Khoi Ngo
 
